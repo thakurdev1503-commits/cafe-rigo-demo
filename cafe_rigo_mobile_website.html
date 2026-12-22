@@ -1,0 +1,665 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Rigo — Mountain Cabin Café in Sector 18, Rohini, Delhi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'warning': '#A15C07',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#012D1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4332',
+        'light-on-primary-container': '#CFFBE2',
+        'light-secondary': '#79573F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDCC6',
+        'light-on-secondary-container': '#452A16',
+        'light-tertiary': '#401B1B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5A302F',
+        'light-on-tertiary-container': '#FFDAD8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#CFFBE2',
+        'dark-secondary': '#EABDA0',
+        'dark-on-secondary': '#452A16',
+        'dark-secondary-container': '#61422C',
+        'dark-on-secondary-container': '#FFDCC6',
+        'dark-tertiary': '#F5B7B4',
+        'dark-on-tertiary': '#4C2524',
+        'dark-tertiary-container': '#5A302F',
+        'dark-on-tertiary-container': '#FFDAD8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Navigation Bar (Centered-Wordmark Underlined Booking Header) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-5xl mx-auto px-page-margin h-14 flex items-center justify-between gap-gutter-sm">
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="#top" class="flex flex-col items-center text-center">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary leading-none">Cafe Rigo</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-wider">Rohini · Sec 18</span>
+        </a>
+
+        <a href="#reserve" class="inline-flex items-center font-label text-label-sm uppercase tracking-wider text-light-primary border-b-2 border-light-primary pb-gutter-xs transition-colors duration-state-change ease-state-change hover:text-light-secondary hover:border-light-secondary">
+          <span data-design-text-token="label-sm">Reserve</span>
+        </a>
+      </div>
+
+      <!-- Mobile Slide-down Navigation Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Primary navigation" class="hidden border-t border-light-outline-variant bg-light-surface-container-low px-page-margin py-gutter-lg">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 gap-gutter-sm">
+          <a href="#menu" class="nav-drawer-link rounded-DEFAULT px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">Menu</a>
+          <a href="#seating" class="nav-drawer-link rounded-DEFAULT px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">Seating</a>
+          <a href="#gallery" class="nav-drawer-link rounded-DEFAULT px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">Gallery</a>
+          <a href="#location" class="nav-drawer-link rounded-DEFAULT px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">Location &amp; Hours</a>
+          <a href="#reserve" class="nav-drawer-link col-span-2 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm text-center font-label text-label-lg">Reserve on WhatsApp</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Hero Section -->
+      <section class="relative bg-light-primary text-light-on-primary overflow-hidden">
+        <div class="relative min-h-[440px] md:min-h-[500px] flex flex-col justify-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAVBpiL1zr-GItSPa8zuoN7HxUL6W7h4jxyIVHqm59HR96-HJw4seMWfGmcuTtp-uSN71x2xuxVLv36BSaWT_JQcLQeukUw0vsct121kao58r-G5talFrAto8UZ2FhsJMtVPc19VmYZs7OEdGZ2tQoKFa3JyceJTghlSPStG_drInkNpt7-uTfT1x1T33_pYlQZ_ycEVb2VLnEFk3rlDEM4DEEnET4zzjGUcrafYHoteTn6xT0xZXLCjSc7T4" alt="Warm mountain cabin style interior of Cafe Rigo with cedar beams, forest green walls, and glowing tungsten lamps" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-light-primary via-light-primary/65 to-light-primary/25"></div>
+
+          <div class="relative z-10 max-w-5xl mx-auto w-full px-page-margin pt-gutter-xl pb-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">cabin</span>
+                <span data-design-text-token="label-sm">Sector 18, Rohini · Delhi</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="inline-flex items-center rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                Unofficial demo, AI-generated images
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance max-w-xl">
+              Warm Timber, Pine &amp; Freshly Brewed Comfort
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose">
+              A cosy mountain-cabin hideaway in Sector 18, Rohini for wood-fired pizzas, creamy pastas, and slow hazelnut coffee.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#reserve" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Reserve on WhatsApp</span>
+              </a>
+
+              <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full border border-light-on-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+                <span data-design-text-token="label-lg">Explore Menu</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Facts Strip (2x2 on mobile, 4 columns on desktop) -->
+      <section aria-label="Cafe highlights" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-light-outline-variant">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Location</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sector 18, Rohini</span>
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Daily Hours</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">11:00 AM – 11:00 PM</span>
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Seating</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cabin &amp; Garden Patio</span>
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Bookings</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">WhatsApp Table Hold</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="max-w-5xl mx-auto w-full px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Cabin Kitchen &amp; Brew Bar</span>
+          <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Signature Menu
+            </h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Prices are demo placeholders</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            Crafted plates and warm brews served fresh from our cabin kitchen. Tap a category to filter.
+          </p>
+        </div>
+
+        <!-- Menu Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter menu by category">
+          <button data-menu-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="menu-filter-chip inline-flex items-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">All Dishes (4)</span>
+          </button>
+          <button data-menu-filter="mains" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="menu-filter-chip inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-gutter-lg py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm">Mains &amp; Grill</span>
+          </button>
+          <button data-menu-filter="coffee" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="menu-filter-chip inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-gutter-lg py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm">Coffee</span>
+          </button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Dish 1: Tandoori Paneer Pizza -->
+          <article data-category="mains" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-item-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWwkhm0pEWY4O0lQKHOsGIBCiYqyZE-VLuInOQaIRSibeUwySITBVkDowUyCmNK4y0J1OmgiNxjiOi371JM8hd_prDgvhlZmyvsE6WFkYsnu1AQ2KQ4dqep3twIQAkUC7bNwxpZtlLKTWM8q37MLDjB-UV9Ijbowfa8inRRE6fl_IyPPCilI8xjp4U31NeHDAe2RMJ9Gkk3GmjhSN_Oc3OTWGklW6mqA_hJYibdWr0fZX03u43BsYVM5SNex7NFJqZcmFx" alt="Wood-fired Tandoori Paneer Pizza served on a cedar board" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Tandoori Paneer Pizza</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary shrink-0">₹XXX</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Smoky tandoori-marinated cottage cheese, charred bell peppers, red onions, and bubbling mozzarella on a crisp stone-baked crust.
+              </p>
+            </div>
+          </article>
+
+          <!-- Dish 2: Pink Sauce Pasta -->
+          <article data-category="mains" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-item-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgWfO4gXGCF27trV2nbjlN4DWta-HiCvdCRULkDFJvoh4La30m4Y_i3v0e-lZUcueBSyHP0ta-rZ26QssFMf50jp7IkK6DLBNn_oKwypSwwvCspgXH7q0z9sJnyymgVWjSh8a8gafLdUOtI2pMgNHif5DtH6YluFGBfIMhBn62Ly968nvmxEEQqRm30lOu2Miiu8p60liuY__mBinkHhxdTmIxKn5KDo9aY3u3D4o81aLMYDZkdy6cMhO9eLmCzw" alt="Creamy Pink Sauce Pasta in a stoneware bowl with fresh basil" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pink Sauce Pasta</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary shrink-0">₹XXX</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Penne tossed in a velvety blend of slow-simmered tomato marinara and rich cream, finished with parmesan and fresh sweet basil.
+              </p>
+            </div>
+          </article>
+
+          <!-- Dish 3: Chicken Sandwich -->
+          <article data-category="mains" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-item-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAigIZvmYJ8iTGNXO0uspGMvnO8Tme1FTBD8ArpoUwXTuGMSX3vgISmnoDVyTWboGRKQkCEs8kSUn8-MRdPN7prNxybTzeMaYrmAsYJ1758H8TAUvEpfVB8KX_7vHmFg_tp9xOAurpzZimta4S-HTXl6p8Xmi0KWq4tSGdrRQmAT-Wu9r1cxbdieDS-Im0-cN8zNcPGz5Qz2oIn18dLfBKbK-Y-82-3wpmx7oI5BWVwSTUPD1eiGqxHKyAj-L0i2w" alt="Toasted grilled Chicken Sandwich cut in half on a wooden platter" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Chicken Sandwich</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary shrink-0">₹XXX</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Herb-grilled chicken breast, melted cheddar, crisp greens, and house garlic aioli pressed between golden toasted sourdough.
+              </p>
+            </div>
+          </article>
+
+          <!-- Dish 4: Hazelnut Coffee -->
+          <article data-category="coffee" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-item-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdtkFu0c9qt2T-4GmRfw9ZtxXnz1N4fQLY5dCtD-J5BcdBRbtdULoH3zWVGJ-yOhH5Dj3wmgbGWF9xWuZgL_8OzcoLrm-B8m8MOalHcQGwgejuo8DaFauB-zxqLinok-OzzMzbQWQj3zjMfbG2csZHFEvnR-b8I_gX0w4xZersBOqOOb45IvrgPXOErHVwDLCQjmgSoDWUagiLMUQ7-G2YjRdp25Av_3DIU57dHISnv5Mphr3E9PJQ_LJI_8jQ" alt="Steaming Hazelnut Coffee in a ceramic mug with roasted hazelnuts" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Hazelnut Coffee</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary shrink-0">₹XXX</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Double-shot espresso folded with steamed milk and roasted hazelnut praline, poured warm into a stoneware cabin mug.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seating Section (Forest Pine Band with Topographic Contour Motif) -->
+      <section id="seating" class="relative bg-light-primary text-light-on-primary py-section overflow-hidden">
+        <!-- Subtle Topographic Contour Pattern -->
+        <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none" aria-hidden="true" viewBox="0 0 400 400" preserveAspectRatio="none">
+          <path d="M-20,80 Q90,20 190,90 T420,60" fill="none" stroke="currentColor" stroke-width="1"></path>
+          <path d="M-20,140 Q110,70 210,150 T420,120" fill="none" stroke="currentColor" stroke-width="1"></path>
+          <path d="M-20,210 Q100,150 230,220 T420,190" fill="none" stroke="currentColor" stroke-width="1"></path>
+          <path d="M-20,290 Q120,230 250,300 T420,270" fill="none" stroke="currentColor" stroke-width="1"></path>
+          <path d="M-20,360 Q140,310 260,370 T420,340" fill="none" stroke="currentColor" stroke-width="1"></path>
+        </svg>
+
+        <div class="relative z-10 max-w-5xl mx-auto w-full px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-primary-container">Two Ways to Unwind</span>
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">
+                Indoor &amp; Outdoor Seating
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-prose">
+                Pick a lamp-lit cedar booth inside or settle beneath string lights on our forest-green patio.
+              </p>
+            </div>
+
+            <!-- Round Typographic Cabin Seal Motif -->
+            <div class="shrink-0 w-16 h-16 rounded-full border border-light-on-primary-container flex flex-col items-center justify-center text-center p-gutter-xs" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-md text-light-on-primary-container">park</span>
+              <span class="font-mono text-mono-sm text-light-on-primary-container leading-none">RIGO</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Indoor Cabin Seating -->
+            <article class="h-full flex flex-col overflow-hidden rounded-lg bg-light-primary-container border border-light-on-primary-container/25">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcuj1ZpGxKARt04pK1hJ5UgUzX3x02zs5QdyAJ2927qxa-53jhB7rU6sRoxW2ubFAy0g0p1JzSb0K1d8Vfp4U-Mss0hAwy_vFSTr4Y_pUsU15KwZxT17WeMpZaJzylRiZIC2yIoEAA5EhasSUY3LAAl3OGNpG9FPYkdCkJrrilUBpiv5f87H-b8Kt-H3I6_DXwKYEik0B992Gh5Uu6Psty1scdiHMsnDg0KtHeKYJCkno8C9bh6yt56BlTtku6" alt="Cosy indoor mountain cabin seating with wooden booths and forest green cushions" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-on-primary-container" aria-hidden="true">cabin</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Indoor Cabin Booths</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                  Timber-lined corners, deep forest green cushions, and warm Edison lamps suited for quiet coffee catch-ups and small groups.
+                </p>
+              </div>
+            </article>
+
+            <!-- Outdoor Garden Patio -->
+            <article class="h-full flex flex-col overflow-hidden rounded-lg bg-light-primary-container border border-light-on-primary-container/25">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMVQE2xLsIsi-a_iUWL9U8Sra-uQsfMfN-bM0pUuL1zey1GTFOfLbkHHYzhwSf5z6gxIQPJcom0SoHTggoDzd3E0U9YjsEZc0wWUmZCgXb87HWYJ1cX7XOxdaLnPspmbXtHrXXfcu8eAlfpMbVTmrM3YhMusZY8EJm5U9eDWa_GM0Rcto8SFI2tM0sE5Sx4Lns4Rvo1E0HJWzFg4adc_39yadOlNW4JpFjxiRVis8ECN-Zta4BBFvSs0ssywKOhw" alt="Outdoor garden patio seating with wooden tables, forest green planters, and string lights" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-on-primary-container" aria-hidden="true">deck</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Outdoor Garden Patio</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                  Open-air wooden tables framed by lush planters and overhead string lights—ideal for breezy Delhi evenings in Rohini.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery" class="max-w-5xl mx-auto w-full px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Visual Tour</span>
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Inside the Cabin
+            </h2>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Unofficial demo, AI-generated images</span>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-gutter-md">
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAVBpiL1zr-GItSPa8zuoN7HxUL6W7h4jxyIVHqm59HR96-HJw4seMWfGmcuTtp-uSN71x2xuxVLv36BSaWT_JQcLQeukUw0vsct121kao58r-G5talFrAto8UZ2FhsJMtVPc19VmYZs7OEdGZ2tQoKFa3JyceJTghlSPStG_drInkNpt7-uTfT1x1T33_pYlQZ_ycEVb2VLnEFk3rlDEM4DEEnET4zzjGUcrafYHoteTn6xT0xZXLCjSc7T4" alt="Cafe Rigo cabin bar and wood beams" class="w-full h-full object-cover">
+          </figure>
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdtkFu0c9qt2T-4GmRfw9ZtxXnz1N4fQLY5dCtD-J5BcdBRbtdULoH3zWVGJ-yOhH5Dj3wmgbGWF9xWuZgL_8OzcoLrm-B8m8MOalHcQGwgejuo8DaFauB-zxqLinok-OzzMzbQWQj3zjMfbG2csZHFEvnR-b8I_gX0w4xZersBOqOOb45IvrgPXOErHVwDLCQjmgSoDWUagiLMUQ7-G2YjRdp25Av_3DIU57dHISnv5Mphr3E9PJQ_LJI_8jQ" alt="Freshly poured hazelnut coffee" class="w-full h-full object-cover">
+          </figure>
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcuj1ZpGxKARt04pK1hJ5UgUzX3x02zs5QdyAJ2927qxa-53jhB7rU6sRoxW2ubFAy0g0p1JzSb0K1d8Vfp4U-Mss0hAwy_vFSTr4Y_pUsU15KwZxT17WeMpZaJzylRiZIC2yIoEAA5EhasSUY3LAAl3OGNpG9FPYkdCkJrrilUBpiv5f87H-b8Kt-H3I6_DXwKYEik0B992Gh5Uu6Psty1scdiHMsnDg0KtHeKYJCkno8C9bh6yt56BlTtku6" alt="Indoor forest green cabin booth" class="w-full h-full object-cover">
+          </figure>
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWwkhm0pEWY4O0lQKHOsGIBCiYqyZE-VLuInOQaIRSibeUwySITBVkDowUyCmNK4y0J1OmgiNxjiOi371JM8hd_prDgvhlZmyvsE6WFkYsnu1AQ2KQ4dqep3twIQAkUC7bNwxpZtlLKTWM8q37MLDjB-UV9Ijbowfa8inRRE6fl_IyPPCilI8xjp4U31NeHDAe2RMJ9Gkk3GmjhSN_Oc3OTWGklW6mqA_hJYibdWr0fZX03u43BsYVM5SNex7NFJqZcmFx" alt="Tandoori paneer pizza on wooden board" class="w-full h-full object-cover">
+          </figure>
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgWfO4gXGCF27trV2nbjlN4DWta-HiCvdCRULkDFJvoh4La30m4Y_i3v0e-lZUcueBSyHP0ta-rZ26QssFMf50jp7IkK6DLBNn_oKwypSwwvCspgXH7q0z9sJnyymgVWjSh8a8gafLdUOtI2pMgNHif5DtH6YluFGBfIMhBn62Ly968nvmxEEQqRm30lOu2Miiu8p60liuY__mBinkHhxdTmIxKn5KDo9aY3u3D4o81aLMYDZkdy6cMhO9eLmCzw" alt="Creamy pink sauce pasta bowl" class="w-full h-full object-cover">
+          </figure>
+          <figure class="aspect-[4/3] overflow-hidden rounded-md bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMVQE2xLsIsi-a_iUWL9U8Sra-uQsfMfN-bM0pUuL1zey1GTFOfLbkHHYzhwSf5z6gxIQPJcom0SoHTggoDzd3E0U9YjsEZc0wWUmZCgXb87HWYJ1cX7XOxdaLnPspmbXtHrXXfcu8eAlfpMbVTmrM3YhMusZY8EJm5U9eDWa_GM0Rcto8SFI2tM0sE5Sx4Lns4Rvo1E0HJWzFg4adc_39yadOlNW4JpFjxiRVis8ECN-Zta4BBFvSs0ssywKOhw" alt="Outdoor garden patio with string lights" class="w-full h-full object-cover">
+          </figure>
+        </div>
+      </section>
+
+      <!-- Location & Timings Section -->
+      <section id="location" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-5xl mx-auto w-full px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Visit Us</span>
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Location &amp; Timings
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Location Card -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cafe Rigo · Sector 18</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Sector 18, Rohini, New Delhi – 110089
+                </p>
+                <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">+91 XXXXX XXXXX (Placeholder)</span>
+                </div>
+              </div>
+
+              <a href="https://maps.google.com/?q=Sector+18+Rohini+Delhi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-secondary text-light-secondary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container">
+                <span data-design-text-token="label-lg">Open in Maps</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Timings Card -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+              <div class="flex items-center gap-gutter-sm text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Opening Hours</h3>
+              </div>
+
+              <dl class="flex flex-col divide-y divide-light-outline-variant">
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Monday – Thursday</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">11:00 AM – 11:00 PM</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Friday – Sunday</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">11:00 AM – 11:30 PM</dd>
+                </div>
+                <div class="pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Last Kitchen Order</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">10:45 PM</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WhatsApp Reservation Section -->
+      <section id="reserve" class="max-w-5xl mx-auto w-full px-page-margin py-section">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Table Hold</span>
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              WhatsApp Reservation
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Choose your preferred seating and party size to send a pre-filled booking message to Cafe Rigo.
+            </p>
+          </header>
+
+          <form id="whatsapp-booking-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="guest-name" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Your Name</label>
+              <input id="guest-name" type="text" placeholder="e.g. Aarav Sharma" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="party-size" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Guests</label>
+              <select id="party-size" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                <option value="2 Guests">2 Guests</option>
+                <option value="4 Guests" selected>4 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="8+ Guests">8+ Guests</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="seating-pref" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Seating Preference</label>
+              <select id="seating-pref" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                <option value="Indoor Cabin Booth">Indoor Cabin Booth</option>
+                <option value="Outdoor Garden Patio">Outdoor Garden Patio</option>
+                <option value="Either Available">Either Available</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="visit-time" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Preferred Time</label>
+              <input id="visit-time" type="text" value="7:30 PM Today" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+            </div>
+
+            <div class="md:col-span-2 flex flex-col gap-gutter-sm pt-gutter-xs">
+              <a id="whatsapp-submit-link" href="https://wa.me/910000000000?text=Hi%20Cafe%20Rigo%2C%20I%20would%20like%20to%20reserve%20a%20table%20for%204%20Guests%20(Indoor%20Cabin%20Booth)%20at%207%3A30%20PM%20Today." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Reserve on WhatsApp</span>
+              </a>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant text-center">
+                Demo WhatsApp number: +91 XXXXX XXXXX
+              </p>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container">
+      <div class="max-w-5xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Cafe Rigo</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-primary-container">Sector 18, Rohini, Delhi</span>
+        </div>
+        <div class="border-t border-light-on-primary-container/25 pt-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-primary-container">
+            Unofficial demo, AI-generated images · Prices &amp; phone are placeholders
+          </p>
+          <a href="#top" data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-primary hover:underline">
+            Back to top
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile nav drawer toggle
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var links = drawer.querySelectorAll('.nav-drawer-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Menu category filter
+      var filterChips = document.querySelectorAll('.menu-filter-chip');
+      var menuCards = document.querySelectorAll('.menu-item-card');
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var selected = chip.getAttribute('data-menu-filter');
+          filterChips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.classList.remove('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+              c.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              c.classList.remove('bg-light-primary', 'text-light-on-primary');
+              c.classList.add('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+            }
+          });
+          menuCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Dynamic WhatsApp reservation link builder
+      var nameInput = document.getElementById('guest-name');
+      var guestsInput = document.getElementById('party-size');
+      var seatingInput = document.getElementById('seating-pref');
+      var timeInput = document.getElementById('visit-time');
+      var waLink = document.getElementById('whatsapp-submit-link');
+
+      function updateWhatsAppHref() {
+        if (!waLink) return;
+        var guestName = nameInput && nameInput.value.trim() ? ' under ' + nameInput.value.trim() : '';
+        var guests = guestsInput ? guestsInput.value : '4 Guests';
+        var seating = seatingInput ? seatingInput.value : 'Indoor Cabin Booth';
+        var time = timeInput && timeInput.value.trim() ? timeInput.value.trim() : '7:30 PM Today';
+        var msg = 'Hi Cafe Rigo, I would like to reserve a table for ' + guests + ' (' + seating + ') at ' + time + guestName + '.';
+        waLink.setAttribute('href', 'https://wa.me/910000000000?text=' + encodeURIComponent(msg));
+      }
+
+      [nameInput, guestsInput, seatingInput, timeInput].forEach(function (el) {
+        if (el) {
+          el.addEventListener('input', updateWhatsAppHref);
+          el.addEventListener('change', updateWhatsAppHref);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
